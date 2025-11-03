@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35706.149
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GIT_RP07_ХАХАЛИН", "GIT_RP07_ХАХАЛИН\GIT_RP07_ХАХАЛИН.csproj", "{627DD57B-F3D2-462F-82A5-F3FCF67B51AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{627DD57B-F3D2-462F-82A5-F3FCF67B51AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{627DD57B-F3D2-462F-82A5-F3FCF67B51AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{627DD57B-F3D2-462F-82A5-F3FCF67B51AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{627DD57B-F3D2-462F-82A5-F3FCF67B51AF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5AA89168-6EAE-47B0-BCA3-E0709998A53D}
+	EndGlobalSection
+EndGlobal
