@@ -48,6 +48,9 @@ namespace GIT_RP07_ХАХАЛИН
             string password = textBox1.Text;
 
             MessageBox.Show($"Добро пожаловать {name}", "Успех", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            Form2 form2 = new Form2(); // создаём объект второй формы
+            form2.Show();              // показываем новую форму
+            this.Close();
         }
     }
 }
