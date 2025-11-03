@@ -21,6 +21,7 @@ namespace GIT_RP07_ХАХАЛИН
             base.Dispose(disposing);
         }
 
+
         #region Код, автоматически созданный конструктором форм Windows
 
         /// <summary>
